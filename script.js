@@ -67,7 +67,7 @@ document.getElementById("analyzeBtn").addEventListener("click", function () {
   // 5. عرض التقرير باستخدام قوالب النصوص
   reportBox.style.display = "block";
   reportBox.innerHTML = `
-        <h4>تقرير الطالب:</h4>
+        <h4>تقرير الطالب (وفاء ياسر):</h4>
         <p>إجمالي الدرجات: <strong>${total}</strong></p>
         <p>المتوسط: <strong>${average.toFixed(1)}</strong></p>
         <p>التقدير: <strong>${letter}</strong></p>
